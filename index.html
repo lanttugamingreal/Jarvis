@@ -1,0 +1,25 @@
+<!doctype html><html lang="fi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020b18"><link rel="manifest" href="manifest.json"><title>J.A.R.V.I.S.</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{height:100dvh;overflow:hidden;background:#020b18;color:#bfefff;font:14px system-ui}
+video,canvas,#ws{position:fixed;inset:0;width:100%;height:100%}
+video{object-fit:cover;opacity:.75}canvas{pointer-events:none}.mir{transform:scaleX(-1)}
+header,footer{position:fixed;left:0;right:0;z-index:5;padding:10px;text-align:center}
+header{top:env(safe-area-inset-top)}footer{bottom:env(safe-area-inset-bottom)}
+h1{letter-spacing:8px;font-size:18px;color:#4fd8ff;text-shadow:0 0 12px #0af}
+#orb{width:64px;height:64px;border-radius:50%;margin:6px auto;border:3px double #4fd8ff;box-shadow:0 0 20px #0af,inset 0 0 20px #0af;background:#032444;color:#fff}
+#orb.on{animation:p 1s infinite alternate}@keyframes p{to{transform:scale(1.15)}}
+button,.card{background:#04264acc;border:1px solid #4fd8ff;border-radius:10px;color:#bfefff}
+nav button{padding:9px;margin:3px}button.a{background:#0a84c6;color:#fff}
+.card{position:absolute;width:170px;padding:10px;touch-action:none;transform-origin:0 0;box-shadow:0 0 14px #0af7;white-space:pre-wrap}
+.card.g{border-color:#fff}.card b{float:right;padding:0 4px}
+#say{min-height:2.6em}#ind{color:#ff6b6b}
+</style></head><body>
+<video id="v" playsinline muted></video><div id="ws"></div><canvas id="c"></canvas>
+<header><h1>J.A.R.V.I.S.</h1><div id="ind"></div><div id="say">Paina ydintä ja puhu. Sano ”apua”.</div></header>
+<footer><button id="orb" aria-label="Mikrofoni">MIC</button><nav>
+<button id="cam">Kamera</button><button id="flip">Käännä</button><button id="scan">Skannaa</button><button id="hand">Eleet</button><button id="note">+ Muistio</button><button id="save">Tallenna: ei</button>
+</nav></footer>
+<script src="app.js"></script></body></html>
